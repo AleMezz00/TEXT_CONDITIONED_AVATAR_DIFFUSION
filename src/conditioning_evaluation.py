@@ -16,10 +16,6 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
 SPLITS_PATH = DATA_DIR / "splits.json"
 
-# DEFINISCO IL PERCORSO E CREO LA CARTELLA PER I RISULTATI DELLA VALUTAZIONE QUANTITATIVA
-QUANTITATIVE_RESULTS_DIR = PROJECT_ROOT / "quantitative_results"
-QUANTITATIVE_RESULTS_DIR.mkdir(parents=True, exist_ok=True)
-
 # CARICO GLI SPLIT SALVATI
 with open(SPLITS_PATH, "r") as file:
     splits = json.load(file)
